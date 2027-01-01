@@ -1,16 +1,50 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viweport" content="width=device-width, initial-scale=1.0" />
-        <title>Kerala &amp; Tech Pop-Quiz Arena</title>
-        <link rel="stylesheet" href="style.css" />
-    </head>
-    <body>
-        <main class="top">
-            <div>
-                <h1>Pop-Quiz Arena</h1>
-            </div>
-        </main>
-    </body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kerala &amp; Tech Pop-Quiz Arena</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="top">
+        <div>
+          <h1>Pop-Quiz Arena</h1>
+          <p class="sub">Kerala &amp; Tech edition</p>
+        </div>
+        <div class="best">Best: <span id="best-score">0</span></div>
+      </header>
+
+      <section id="start-screen" class="card">
+        <label for="category-select">Pick a topic</label>
+        <select id="category-select">
+          <option value="all">Mix (All)</option>
+          <option value="kerala">Kerala</option>
+          <option value="tech">Tech</option>
+        </select>
+        <button id="start-btn" class="btn primary" type="button">Start quiz</button>
+      </section>
+
+      <section id="quiz-screen" class="card hidden">
+        <div class="meta">
+          <span id="progress">1 / 8</span>
+          <span id="timer">15s</span>
+          <span id="score">Score: 0</span>
+        </div>
+        <h2 id="question-text"></h2>
+        <div id="choices" class="choices"></div>
+        <p id="feedback" class="feedback"></p>
+        <button id="next-btn" class="btn hidden" type="button">Next</button>
+      </section>
+
+      <section id="end-screen" class="card hidden">
+        <h2>Done!</h2>
+        <p id="final-summary"></p>
+        <button id="restart-btn" class="btn primary" type="button">Play again</button>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
 </html>
